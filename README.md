@@ -32,4 +32,5 @@ Did it help? ___
 - Limit: automated checks cannot verify every claim, so review AI text before use.
 
 ## Live App Link
+https://air-quality-report-nzagkesphhbyj3s8dujczn.streamlit.app
 ___
